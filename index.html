@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>My Updated Website</h1>
+
+    <p>Hello! I am Ed Angelo Marion S. Navales a Computer Engineering student.</p>
+
+    <p id="clock">Loading...</p>
+
+    <script>
+        function updateClock() {
+            document.getElementById("clock").textContent =
+                new Date().toLocaleTimeString();
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+</body>
+</html>
